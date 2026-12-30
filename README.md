@@ -1,4 +1,4 @@
-# Metapad v4
+# Metapad v4 - Legacy version using Python
 
 Metapad is a lightweight text editor built with PyQt, now compatible with **PyQt6 and PyQt5** from the same codebase. It features line numbers, a clean “white-paper” UI, minimal syntax highlighting, Find/Replace, Go To Line, word wrap, and reliable printing (Preview + Direct).
 
