@@ -1,5 +1,7 @@
 # Metapad 5.1.6
 
+<img width="987" height="711" alt="metapad5" src="https://github.com/user-attachments/assets/052818eb-0a1f-4303-b7c4-509e8964f71f" />
+
 A Linux UTF-8 editor with one native Rust and iced interface. The package
 provides /usr/bin/metapad and the net.techtimejourney.Metapad desktop entry.
 It requires neither Qt nor a Python interpreter. The tiny-skia software
