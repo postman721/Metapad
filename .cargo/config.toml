@@ -1,0 +1,4 @@
+[build]
+target-dir = "build/cargo"
+[resolver]
+incompatible-rust-versions = "fallback"

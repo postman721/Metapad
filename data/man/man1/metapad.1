@@ -1,0 +1,52 @@
+.TH METAPAD 1
+.SH NAME
+metapad \- edit UTF-8 plain text
+.SH SYNOPSIS
+.B metapad
+.RB [ \-\-theme " ID" ]
+.RI [ file ]
+.br
+.B metapad \-\-list-themes
+.br
+.B metapad --version
+.SH DESCRIPTION
+Open a local text file or an empty document. A document can contain up to
+16 MiB and lines up to 16,384 characters. Saving preserves a UTF-8 BOM
+and uniform line endings by default. File > Save format chooses LF, CRLF
+or CR and controls the UTF-8 byte order mark for the next save.
+The Find and replace dialog can count matches without editing the document.
+Help shows the iced version and keyboard shortcuts.
+.SH APPEARANCE
+View > Appearance selects Follow LWM, LWM Graphite, LWM Dark, LWM Blue,
+Paper light or Night. Only Follow LWM tracks desktop updates.
+.TP
+.B \-\-list-themes
+List available theme IDs and exit.
+.TP
+.BI \-\-theme " ID"
+Select and remember a theme. Built-in IDs are desktop, lwm-graphite,
+lwm-dark, lwm-blue, light and dark.
+.SH UNDO HISTORY
+Edit > Undo history limit sets the number of undo and redo groups to retain.
+The default is 100. The range is 0 to 1000. Zero disables undo.
+Reducing this value immediately discards excess history.
+Each Replace All counts as one group. Saving preserves history.
+.SH KEYS
+Ctrl+O opens a file. Ctrl+S saves. Ctrl+Shift+S saves a copy.
+Ctrl+F finds text. Ctrl+G jumps to a line. Ctrl+R reloads from disk.
+Ctrl+Shift+C counts words. F5 inserts local date and time.
+.SH PRINTING
+Ctrl+P opens the print panel. Choose a CUPS printer or use the displayed
+default. Print entire document sends the complete plain text to the queue.
+The preview is limited to 4,096 characters. Ctrl+Shift+P opens the PDF
+save dialog. PDF export works without CUPS. Both include unsaved edits
+and leave the open document and its save status unchanged.
+.SH FILES
+.I ~/.config/metapad/iced.json
+stores preferences and recent paths unless XDG_CONFIG_HOME is set.
+.PP
+.I ~/.config/lwm-wayland/app-palette.json
+provides live desktop colors. XDG_CONFIG_HOME changes the configuration
+root. LWM_APP_PALETTE_FILE can specify an absolute path instead.
+Valid version 1 palette exports in the adjacent themes/ directory appear
+as additional choices on startup.

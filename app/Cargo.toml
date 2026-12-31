@@ -1,0 +1,35 @@
+[package]
+name = "metapad-iced"
+default-run = "metapad"
+version = "5.1.6"
+edition = "2024"
+rust-version = "1.85"
+license = "GPL-2.0-only"
+publish = false
+
+[[bin]]
+name = "metapad"
+path = "src/main.rs"
+
+[[bin]]
+name = "metapad-pdf"
+path = "src/bin/metapad-pdf.rs"
+
+[dependencies]
+engine = { package = "metapad", path = ".." }
+iced = { version = "=0.13.1", default-features = false, features = [
+    "tiny-skia", "advanced", "tokio",
+] }
+libc = "0.2"
+memchr = "2"
+simdutf8 = "0.1.5"
+tokio = { version = "1", features = ["rt-multi-thread", "time"] }
+serde_json = "1"
+regex = "1"
+regex-syntax = "0.8"
+tempfile = "3"
+ropey = { version = "1.6", default-features = false, features = ["simd"] }
+iced_graphics = "0.13"
+serde = { version = "1", features = ["derive"] }
+unicode-segmentation = "1.12"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }

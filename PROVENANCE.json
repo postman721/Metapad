@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/postman721/Metapad",
+  "commit": "36598a836761e7947546739fa109e660216d3472",
+  "license": "GPL-2.0-only",
+  "upstream_sha256": {
+    "metapad.py": "4b558283394aa291de6a7ba5d26454f230f25964e8af3ad512a70ff84fc61907",
+    "README.md": "7dddfa8c1a97c7d7f2c09f5d6dea326e383b8d0894bb6b317334d0d4f8781007",
+    "Copyright": "6246103e68edb50c8bb4b70e2f62c8ecd47aa508b1fefa7ab3889871ba37134f"
+  },
+  "adaptation": "Rust and iced port of the LWM Wayland adaptation. The hashes identify the original files at the commit above.",
+  "release_base": {
+    "version": "5.1.5",
+    "archive": "metapad-5.1.5.tar.gz",
+    "sha256": "8e85214d43d81b97b1c533f98e25c1d29226dcd80fb2e0a393c12386e0bc7dd7"
+  }
+}

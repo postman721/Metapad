@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Metapad
+GenericName=Text Editor
+Comment=Edit plain text with safe saving, find and replace, and desktop colors
+Exec=metapad %f
+TryExec=metapad
+Icon=metapad
+Terminal=false
+Categories=Utility;TextEditor;
+MimeType=text/plain;text/markdown;text/x-python;text/x-shellscript;text/x-csrc;text/x-chdr;text/x-c++src;text/x-c++hdr;application/json;
+StartupNotify=true
+Keywords=text;editor;notes;code;find;replace;

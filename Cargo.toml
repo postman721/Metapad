@@ -1,0 +1,30 @@
+[package]
+name = "metapad"
+version = "5.1.6"
+edition = "2024"
+rust-version = "1.85"
+license = "GPL-2.0-only"
+publish = false
+
+[lib]
+path = "rust/lib.rs"
+crate-type = ["rlib", "cdylib"]
+
+# Keep local path dependencies below a single Cargo workspace root.
+# Cargo uses relative crate identities here, stable across build paths.
+[workspace]
+members = ["app"]
+exclude = ["fuzz", "vendor/iced_winit", "vendor/winit"]
+resolver = "3"
+
+[profile.release]
+strip = "symbols"
+opt-level = 2
+[profile.dev]
+debug = 0
+
+# Use the display directly when starting the tiny-skia renderer on Linux.
+[patch.crates-io]
+iced_winit = { path = "vendor/iced_winit" }
+# Commit the initial Wayland acknowledgement before slow layout work.
+winit = { path = "vendor/winit" }

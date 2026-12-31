@@ -1,9 +1,19 @@
 Metapad v.2.0
 Copyright (c) 2017 JJ Posti <techtimejourney.net>
 
+Metapad v. 5.0 - 
+Copyright (c) 2026 JJ Posti <techtimejourney.net>
+
+
 This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, specifically under version 2 of the License.
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
 For a full copy of the GNU General Public License, visit:
 https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+LWM Graphite, Dark and Blue color values adapted for Metapad from
+++Editor 3.6.2, resources/themes and themes.cpp, by JJ Posti
+Copyright (C) 2020-2026 JJ Posti <https://www.techtimejourney.net>
+https://github.com/postman721/Editor
+Available under GPL-2.0-or-later OR Apache-2.0. This adaptation uses GPLv2.

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>net.techtimejourney.Metapad</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-only</project_license>
+  <name>Metapad</name>
+  <summary>Edit plain text with line numbers and find and replace</summary>
+  <description><p>Write notes or edit source files in UTF-8. Metapad includes
+  text preview, word counts, Python highlighting and atomic saving.</p></description>
+  <launchable type="desktop-id">net.techtimejourney.Metapad.desktop</launchable>
+  <provides><binary>metapad</binary></provides>
+</component>
